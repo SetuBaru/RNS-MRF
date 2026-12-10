@@ -42,18 +42,18 @@ Download the MGTAB files (`edge_index.pt`, `edge_type.pt`, `edge_weight.pt`, `la
 ```bash
 python -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
-bash run_all.sh data          # about 11 hours on 2 CPU cores
+bash run_all.sh data          # about 2 hours on 8 CPU cores
 ```
 
 Or step by step:
 
 ```bash
-python replicate_all.py --data-dir data --out-dir results                     # ~30 min
-python graph_models.py --data-dir data --out graph_models_per_split.csv       # ~3 hours
+python replicate_all.py --data-dir data --out-dir results                     # ~10 min
+python graph_models.py --data-dir data --out graph_models_per_split.csv       # ~1 hour
 python compare_results.py --graph graph_models_per_split.csv --replication results/results_per_split.csv
-python paper_checks.py all --data-dir data --out-dir paper_checks              # ~1 hour
-python features828.py --data-dir data --out features828_per_split.csv          # ~4.5 hours
-python combined_experiment.py --data-dir data                                  # ~1.5 hours
+python paper_checks.py all --data-dir data --out-dir paper_checks              # ~15 minutes
+python features828.py --data-dir data --out features828_per_split.csv          # ~1.25 hours
+python combined_experiment.py --data-dir data                                  # ~30 minutes
 ```
 
 Quick checks that everything is installed (minutes, numbers not meaningful):
