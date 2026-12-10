@@ -1,0 +1,6 @@
+group,Logistic Regression,XGBoost,Random Forest,Random Forest + MRF,RNS,RNS-MRF
+Degree,0.591,0.5914,0.5747,0.5854,0.7264,0.7327
++ Centrality,0.5978,0.6107,0.5851,0.613,0.7256,0.7293
++ Local structure,0.6001,0.613,0.5787,0.6129,0.7229,0.7353
++ Community,0.6219,0.6378,0.6241,0.6504,0.7268,0.7351
++ Interactions,0.695,0.7265,0.7238,0.7396,0.7467,0.7542

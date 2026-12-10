@@ -1,0 +1,151 @@
+seed,group,n_features,model,f1
+42,Degree,3,Logistic Regression,0.5781637717121588
+42,Degree,3,XGBoost,0.5747836835599506
+42,Degree,3,Random Forest,0.5714285714285714
+42,Degree,3,Random Forest + MRF,0.5797453001819285
+42,Degree,3,RNS,0.7332155477031802
+42,Degree,3,RNS-MRF,0.7325102880658436
+42,+ Centrality,5,Logistic Regression,0.5975460122699386
+42,+ Centrality,5,XGBoost,0.6061334936861095
+42,+ Centrality,5,Random Forest,0.5840474620962426
+42,+ Centrality,5,Random Forest + MRF,0.6084756483238457
+42,+ Centrality,5,RNS,0.746031746031746
+42,+ Centrality,5,RNS-MRF,0.7457627118644068
+42,+ Local structure,8,Logistic Regression,0.5991244527829893
+42,+ Local structure,8,XGBoost,0.608058608058608
+42,+ Local structure,8,Random Forest,0.5728155339805825
+42,+ Local structure,8,Random Forest + MRF,0.6081258191349934
+42,+ Local structure,8,RNS,0.7446043165467626
+42,+ Local structure,8,RNS-MRF,0.743103448275862
+42,+ Community,15,Logistic Regression,0.6184126984126984
+42,+ Community,15,XGBoost,0.6322418136020151
+42,+ Community,15,Random Forest,0.6330209084354722
+42,+ Community,15,Random Forest + MRF,0.65625
+42,+ Community,15,RNS,0.7411444141689373
+42,+ Community,15,RNS-MRF,0.7437185929648241
+42,+ Interactions,40,Logistic Regression,0.6891117478510028
+42,+ Interactions,40,XGBoost,0.7270029673590505
+42,+ Interactions,40,Random Forest,0.7400346620450606
+42,+ Interactions,40,Random Forest + MRF,0.7467741935483871
+42,+ Interactions,40,RNS,0.7604070305272895
+42,+ Interactions,40,RNS-MRF,0.7622317596566524
+43,Degree,3,Logistic Regression,0.5927318295739349
+43,Degree,3,XGBoost,0.5944615384615385
+43,Degree,3,Random Forest,0.5652459016393443
+43,Degree,3,Random Forest + MRF,0.5730695596681558
+43,Degree,3,RNS,0.7071428571428572
+43,Degree,3,RNS-MRF,0.7163420829805249
+43,+ Centrality,5,Logistic Regression,0.5905118601747815
+43,+ Centrality,5,XGBoost,0.6088034717916925
+43,+ Centrality,5,Random Forest,0.582709326072158
+43,+ Centrality,5,Random Forest + MRF,0.6079582517938682
+43,+ Centrality,5,RNS,0.7013452914798206
+43,+ Centrality,5,RNS-MRF,0.7063903281519862
+43,+ Local structure,8,Logistic Regression,0.5949367088607594
+43,+ Local structure,8,XGBoost,0.6143302180685358
+43,+ Local structure,8,Random Forest,0.5814606741573034
+43,+ Local structure,8,Random Forest + MRF,0.6100334448160535
+43,+ Local structure,8,RNS,0.6951774340309372
+43,+ Local structure,8,RNS-MRF,0.7165217391304348
+43,+ Community,15,Logistic Regression,0.615979381443299
+43,+ Community,15,XGBoost,0.6338939197930142
+43,+ Community,15,Random Forest,0.6110304789550073
+43,+ Community,15,Random Forest + MRF,0.6379430159833217
+43,+ Community,15,RNS,0.7079482439926063
+43,+ Community,15,RNS-MRF,0.7160068846815835
+43,+ Interactions,40,Logistic Regression,0.7
+43,+ Interactions,40,XGBoost,0.7300150829562594
+43,+ Interactions,40,Random Forest,0.7108753315649867
+43,+ Interactions,40,Random Forest + MRF,0.732824427480916
+43,+ Interactions,40,RNS,0.7381174277726001
+43,+ Interactions,40,RNS-MRF,0.7482394366197183
+44,Degree,3,Logistic Regression,0.5964240102171137
+44,Degree,3,XGBoost,0.5951219512195122
+44,Degree,3,Random Forest,0.5773462783171521
+44,Degree,3,Random Forest + MRF,0.6014851485148515
+44,Degree,3,RNS,0.7347670250896058
+44,Degree,3,RNS-MRF,0.7344150298889838
+44,+ Centrality,5,Logistic Regression,0.6033940917661847
+44,+ Centrality,5,XGBoost,0.6145320197044335
+44,+ Centrality,5,Random Forest,0.5835616438356165
+44,+ Centrality,5,Random Forest + MRF,0.6232073011734028
+44,+ Centrality,5,RNS,0.7343608340888486
+44,+ Centrality,5,RNS-MRF,0.7344827586206897
+44,+ Local structure,8,Logistic Regression,0.6027918781725888
+44,+ Local structure,8,XGBoost,0.6157666045934203
+44,+ Local structure,8,Random Forest,0.5752274317704689
+44,+ Local structure,8,Random Forest + MRF,0.6228187919463087
+44,+ Local structure,8,RNS,0.7267709291628335
+44,+ Local structure,8,RNS-MRF,0.745531914893617
+44,+ Community,15,Logistic Regression,0.6227154046997389
+44,+ Community,15,XGBoost,0.6432291666666666
+44,+ Community,15,Random Forest,0.6258111031002163
+44,+ Community,15,Random Forest + MRF,0.6652452025586354
+44,+ Community,15,RNS,0.7368421052631579
+44,+ Community,15,RNS-MRF,0.7486910994764397
+44,+ Interactions,40,Logistic Regression,0.6946454413892909
+44,+ Interactions,40,XGBoost,0.7255048616305161
+44,+ Interactions,40,Random Forest,0.7205623901581723
+44,+ Interactions,40,Random Forest + MRF,0.7475409836065574
+44,+ Interactions,40,RNS,0.7571157495256167
+44,+ Interactions,40,RNS-MRF,0.7631814119749777
+45,Degree,3,Logistic Regression,0.5891181988742964
+45,Degree,3,XGBoost,0.5941422594142259
+45,Degree,3,Random Forest,0.5744814582023884
+45,Degree,3,Random Forest + MRF,0.5803627267041901
+45,Degree,3,RNS,0.7235915492957746
+45,Degree,3,RNS-MRF,0.7326246933769419
+45,+ Centrality,5,Logistic Regression,0.5980271270036991
+45,+ Centrality,5,XGBoost,0.6105651105651105
+45,+ Centrality,5,Random Forest,0.5857338820301783
+45,+ Centrality,5,Random Forest + MRF,0.6138743455497382
+45,+ Centrality,5,RNS,0.727433628318584
+45,+ Centrality,5,RNS-MRF,0.731128074639525
+45,+ Local structure,8,Logistic Regression,0.6010037641154329
+45,+ Local structure,8,XGBoost,0.6139592340951204
+45,+ Local structure,8,Random Forest,0.5819958129797628
+45,+ Local structure,8,Random Forest + MRF,0.612
+45,+ Local structure,8,RNS,0.7300177619893428
+45,+ Local structure,8,RNS-MRF,0.7408041060735672
+45,+ Community,15,Logistic Regression,0.6290115532734275
+45,+ Community,15,XGBoost,0.6373056994818653
+45,+ Community,15,Random Forest,0.6149383611312546
+45,+ Community,15,Random Forest + MRF,0.640722724113968
+45,+ Community,15,RNS,0.7212230215827338
+45,+ Community,15,RNS-MRF,0.7308684436801376
+45,+ Interactions,40,Logistic Regression,0.6917080085046067
+45,+ Interactions,40,XGBoost,0.7155425219941349
+45,+ Interactions,40,Random Forest,0.7136715391229579
+45,+ Interactions,40,Random Forest + MRF,0.7308970099667774
+45,+ Interactions,40,RNS,0.7334558823529411
+45,+ Interactions,40,RNS-MRF,0.7402258905299739
+46,Degree,3,Logistic Regression,0.5983658076681333
+46,Degree,3,XGBoost,0.5984943538268507
+46,Degree,3,Random Forest,0.5848806366047745
+46,Degree,3,Random Forest + MRF,0.5925457991156032
+46,Degree,3,RNS,0.733392382639504
+46,Degree,3,RNS-MRF,0.7474402730375427
+46,+ Centrality,5,Logistic Regression,0.599502487562189
+46,+ Centrality,5,XGBoost,0.6134817563388992
+46,+ Centrality,5,Random Forest,0.5896032831737346
+46,+ Centrality,5,Random Forest + MRF,0.6112956810631229
+46,+ Centrality,5,RNS,0.7190605239385727
+46,+ Centrality,5,RNS-MRF,0.7289719626168224
+46,+ Local structure,8,Logistic Regression,0.6024250159540523
+46,+ Local structure,8,XGBoost,0.6126804770872567
+46,+ Local structure,8,Random Forest,0.5820476858345021
+46,+ Local structure,8,Random Forest + MRF,0.6114478114478115
+46,+ Local structure,8,RNS,0.7180417044424298
+46,+ Local structure,8,RNS-MRF,0.7305389221556886
+46,+ Community,15,Logistic Regression,0.6233766233766234
+46,+ Community,15,XGBoost,0.6423927178153446
+46,+ Community,15,Random Forest,0.6356363636363637
+46,+ Community,15,Random Forest + MRF,0.6519886363636364
+46,+ Community,15,RNS,0.7269406392694064
+46,+ Community,15,RNS-MRF,0.736098852603707
+46,+ Interactions,40,Logistic Regression,0.6995645863570392
+46,+ Interactions,40,XGBoost,0.7344461305007587
+46,+ Interactions,40,Random Forest,0.7339771729587358
+46,+ Interactions,40,Random Forest + MRF,0.74
+46,+ Interactions,40,RNS,0.7442289935364728
+46,+ Interactions,40,RNS-MRF,0.7571428571428571
